@@ -1,0 +1,1 @@
+Straights in GSTP

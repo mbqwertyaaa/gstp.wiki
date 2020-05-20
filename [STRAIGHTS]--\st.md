@@ -1,1 +1,1 @@
-Straights in GSTP
+Straight track in GSTP.

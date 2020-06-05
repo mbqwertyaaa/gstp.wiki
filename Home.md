@@ -6,7 +6,7 @@ GSTP is an acronym for the full title "_G Scale Track Pack_". The "G" originally
 Units: 1u = 1'' / 1 inch  
 Gauge: 14u  
 Track Separation: 64u between centers.  
-Track Rotation: 90°. It is not necessary to rotate a piece of track any finer than 90°, as every angle of track you could ever want is available to you. If a piece is heading right and you want it to head left, change the _filename_ and not the rotation. EX: st
+Track Rotation: 90°. It is not necessary to rotate a piece of track any finer than 90°, as every angle of track you could ever want is available to you. If a piece is heading right and you want it to head left, change the _filename_ and not the rotation.
 
 Slopes (Flat track with a horizontal slope):  
 `0/0 (Grid aligned straight) 0°`  

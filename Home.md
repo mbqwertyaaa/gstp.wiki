@@ -15,4 +15,5 @@ Slopes (Flat track with a horizontal slope:
 
 Grade: 3.125% 1u rise over 32u run. (1/32)
 
+//TODO Add images.
 

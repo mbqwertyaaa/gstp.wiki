@@ -1,13 +1,43 @@
 # Folder Structure
 There is a very efficient folder structure for this pack that admittedly has a steep learning curve. This page is dedicated to easing that learning curve.  
-Every main folder in gstp\ is only 2 characters wide, and is the first two letters of the word. For example:  
-st/ means Straights.
+Every main folder in gstp\models\gstp is only 2 characters wide and is the first two letters of the word. For example:  
+st/ = Straights.
 
 ### [FOLDERS]
 gstp\models\gstp\  
 > cu\ [CURVES]  
 > > r512\  
+> > > 0090  
+l014  
+l0024  
+l0044
+l1424 
+l2444   
+l1444  
+ls  
+r014  
+r0024  
+r0044
+r1424 
+r2444   
+r1444  
+rs  
+> >
 > > r576\  
+> > > 0090  
+l014  
+l0024  
+l0044  
+l1424  
+l2444   
+l1444  
+r014  
+r0024  
+r0044  
+r1424  
+r2444  
+r1444  
+> > 
 > > r1024\  
 > > r1088\  
 > > r1536\  

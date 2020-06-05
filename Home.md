@@ -1,6 +1,9 @@
 # Welcome to the GSTP wiki!
-This is a track pack for Garry's Mod using the [Trakpak 3](https://github.com/MagnumMacKivler/trakpak3) design philosophy by [Magnum MacKivler](https://github.com/MagnumMacKivler).  
+This is a track pack made in Hammer Propper for Garry's Mod made by [qwertyaaa](https://github.com/mbqwertyaaa) using the [Trakpak 3](https://github.com/MagnumMacKivler/trakpak3) design philosophy by [Magnum MacKivler](https://github.com/MagnumMacKivler).  
 GSTP is an acronym for the full title "_G Scale Track Pack_". The "G" originally stood for Gmod, back when Sligwolf released his Mini-trains addon around 2013. The track gauge at that time was 13u. This meant that the rails were off-grid when working in Hammer, 0.5u on either side of 12. 
+
+# GSWP (G Scale Wheel Pack)
+This part is maintained by the other contributor, [Gold Heart](https://github.com/GoldHeartTheOne).
 
 # Basic Information
 Units: 1u = 1'' / 1 inch  

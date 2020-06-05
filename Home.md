@@ -8,13 +8,19 @@ Gauge: 14u
 Track Separation: 64u between centers.  
 Track Rotation: 90°. It is not necessary to rotate a piece of track any finer than 90°, as every angle of track you could ever want is available to you. If a piece is heading right and you want it to head left, change the _filename_ and not the rotation.
 
+Curves: 
+//TODO
+
 Slopes (Flat track with a horizontal slope):  
 `0/0 (Grid aligned straight) 0°`  
 `1/4 (Right or left 1u for every 4u forward) 14.04°`   
 `2/4 (Right or left 2u for every 4u forward) 26.57°`  
 `4/4 (4u to the side for every 4u forward) 45°`  
 
-Grade: 3.125% 1u rise over 32u run. (1/32)
+Grade: 3.125% 1u rise over 32u run. (1/32)  
 
+Materials:
+[Propper Textures](https://github.com/MagnumMacKivler/proppertextures)  
+In order to see these textures in Hammer, you need to install the \models\proppertextures in the materials folder. Ignore the \proppertextures folder unless you are making props with [Propper](https://developer.valvesoftware.com/wiki/Propper).
 //TODO Add images.
 

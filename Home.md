@@ -3,25 +3,36 @@ This is a track pack made in Hammer Propper for Garry's Mod made by [qwertyaaa](
 GSTP is an acronym for the full title "_G Scale Track Pack_". The "G" originally stood for Gmod, back when Sligwolf released his Mini-trains addon around 2013. The track gauge at that time was 13u. This meant that the rails were off-grid when working in Hammer, 0.5u on either side of 12.  
 //TODO finish the backstory
 
-# GSWP (G Scale Wheel Pack)
-This part is maintained by the other contributor, [Gold Heart](https://github.com/GoldHeartTheOne).
+# GSWP  
+GSWP is an acronym for the subpart "_G Scale Wheel Pack_"
+and is maintained by the other contributor, [Gold Heart](https://github.com/GoldHeartTheOne).
 
 # Basic Information
 Units: 1u = 1'' / 1 inch  
 Gauge: 14u  
 Track Separation: 64u between centers.  
-Track Rotation: 90°. It is not necessary to rotate a piece of track any finer than 90°, as every angle of track you could ever want is available to you. If a piece is heading right and you want it to head left, change the _filename_ and not the rotation.
+Track Rotation: 90°. It is not necessary to rotate a piece of track to any finer degree than 90°, as every angle of track you could ever want is available to you. If a piece is heading right and you want it to head left, change the _filename_ and not the rotation.
 
-Curves: 
-//TODO
+Curves (Vertically flat track with an arc segment between two different horizontal slopes):  
+`0090 (Straight on to 90° to the right)`  
+`(l/r)0014 (Straight to 1/4 slope) 0° > 14.04°`  
+`(l/r)0024 (Straight to 2/4 slope) 0° > 26.57°`  
+`(l/r)0044 (Straight to 4/4 slope) 0° > 45°`  
+`(l/r)1424 (1/4 to 2/4 slope) 14.04° > 26.57°`  
+`(l/r)1444 (1/4 to 4/4 slope) 14.04° > 45°`  
+`(l/r)2444 (2/4 to 4/4 slope) 26.57° > 45°`  
 
-Slopes (Flat track with a horizontal slope):  
+Straights (Vertically flat track with a horizontal slope):  
 `0/0 (Grid aligned straight) 0°`  
 `1/4 (Right or left 1u for every 4u forward) 14.04°`   
 `2/4 (Right or left 2u for every 4u forward) 26.57°`  
 `4/4 (4u to the side for every 4u forward) 45°`  
 
 Grade: 3.125% 1u rise over 32u run. (1/32)  
+`0/0 (Grid aligned straight) 0°`  
+`1/4 (Right or left 1u for every 4u forward) 14.04°`   
+`2/4 (Right or left 2u for every 4u forward) 26.57°`  
+`4/4 (4u to the side for every 4u forward) 45°`  
 
 Materials:
 [Propper Textures](https://github.com/MagnumMacKivler/proppertextures)  

@@ -5,7 +5,7 @@ GSTP is an acronym for the full title "_G Scale Track Pack_". The "G" originally
 
 # GSWP  
 GSWP is an acronym for the subpart "_G Scale Wheel Pack_"
-and is maintained by the other contributor, [Gold Heart](https://github.com/GoldHeartTheOne).
+and is maintained by the other contributor, [Gold Heart](https://github.com/GoldHeartTheOne). It contains sizes from 6u to 66u size wheels with bodygroups for different wheel styles including high spoke density and no spokes at all.
 
 # Basic Information
 Units: 1u = 1'' / 1 inch  

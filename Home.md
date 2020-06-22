@@ -10,7 +10,7 @@ and is maintained by the other contributor, [Gold Heart](https://github.com/Gold
 # Basic Information
 Units: 1u = 1'' or 1 inch  
 Gauge: 14u  
-Origin: Point between rails and sleepers. (4u from bottom, 2u from top)
+Origin: Point between rails and sleepers. (4u from bottom, 2u from top)  
 Rails: 1x2u (WxH)  
 Sleepers: 4x4u (WxH)  
 Track Separation: 64u between centers.  

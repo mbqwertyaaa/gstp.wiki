@@ -1,6 +1,6 @@
 # Folder Structure
-There is a very efficient folder structure for this pack that admittedly has a steep learning curve. This page is dedicated to easing that learning curve.  
-Every main folder in gstp\models\gstp is only 2 characters wide and is the first two letters of the word. For example:  
+There is a very efficient folder structure for this pack that may have a steep learning curve. This page is dedicated to easing that learning curve.  
+Every main folder in gstp\models\gstp is only 2 characters long and is the first two letters of the word. For example:  
 st/ = Straights.
 
 ### [FOLDERS]
@@ -14,14 +14,14 @@ l0044
 l1424  
 l2444  
 l1444  
-ls  
+ls  [S Bend]
 r014  
 r0024  
 r0044  
 r1424  
 r2444   
 r1444  
-rs  
+rs  [S Bend]
 > >
 > > r576\  
 > > > 0090  

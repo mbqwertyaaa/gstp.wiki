@@ -5,7 +5,9 @@ GSTP is an acronym for the full title "_G Scale Track Pack_". The "G" originally
 
 # GSWP  
 GSWP is an acronym for the subpart "_G Scale Wheel Pack_"
-and is maintained by the other contributor, [Gold Heart](https://github.com/GoldHeartTheOne). It contains sizes from 6u to 66u size wheels with bodygroups for different wheel styles including high spoke density and no spokes at all.
+and is maintained by the other contributor, [Gold Heart](https://github.com/GoldHeartTheOne). It contains sizes from 6u to 66u size wheels with bodygroups for different wheel styles including high spoke density and no spokes at all.  
+
+//Insert picture of assorted track  
 
 # Basic Information
 Units: 1u = 1'' or 1 inch  
@@ -13,8 +15,9 @@ Gauge: 14u
 Origin: Point between rails and sleepers. (4u from bottom, 2u from top)  
 Rails: 1x2u (WxH)  
 Sleepers: 4x4u (WxH)  
-Track Separation: 64u between centers.  
-Track Rotation: 90°. It is not necessary to rotate a piece of track to any finer degree than 90°, as every angle of track you could ever want is available to you. If a piece is heading right and you want it to head left, change the _filename_ and not the rotation.
+Separation: 64u between track centers.  
+Rotation: 90°. It is not necessary to rotate a piece of track to any finer degree than 90°, as every angle of track you could ever want is available to you in model form. If a piece is rotated finer than 90°, it will not line up with other pieces of track. If a piece is heading right and you want it to head left, change the _filename_ and not the rotation.  
+Important note: S bends exist to go between two parallel tracks only on grid aligned straights.
 
 Curves (Vertically flat track with an arc segment between two different horizontal slopes):  
 `0090 (Straight on to 90° to the right)`  

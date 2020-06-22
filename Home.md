@@ -8,8 +8,11 @@ GSWP is an acronym for the subpart "_G Scale Wheel Pack_"
 and is maintained by the other contributor, [Gold Heart](https://github.com/GoldHeartTheOne). It contains sizes from 6u to 66u size wheels with bodygroups for different wheel styles including high spoke density and no spokes at all.
 
 # Basic Information
-Units: 1u = 1'' / 1 inch  
+Units: 1u = 1'' or 1 inch  
 Gauge: 14u  
+Origin: Point between rails and sleepers. (4u from bottom, 2u from top)
+Rails: 1x2u (WxH)  
+Sleepers: 4x4u (WxH)  
 Track Separation: 64u between centers.  
 Track Rotation: 90°. It is not necessary to rotate a piece of track to any finer degree than 90°, as every angle of track you could ever want is available to you. If a piece is heading right and you want it to head left, change the _filename_ and not the rotation.
 

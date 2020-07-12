@@ -34,7 +34,7 @@ Important note: S bends exist to go between two parallel tracks only on grid ali
 `2/4 (Right or left 2u for every 4u forward) 26.57°`  
 `4/4 (4u to the side for every 4u forward) 45°`  
 
-### Grade: 3.125% 1u rise over 32u run. (1/32)  
+### Grade: 3.125% 1u rise over 32u run, a 1/32 slope. (Horizontally flat track with a vertical slope)  
 `0/0 (Grid aligned straight) 0°`  
 `1/4 (Right or left 1u for every 4u forward) 14.04°`   
 `2/4 (Right or left 2u for every 4u forward) 26.57°`  

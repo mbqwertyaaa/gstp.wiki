@@ -1,8 +1,8 @@
 # Turnouts in GSTP  
 Turn-outs. Get it? They turn out from one track to another.  
 There are two types of turnout currently:  
-j\ Junction (
-dj\ Double Junction
+j\ Junction (One side straight, one side diverging.)  
+dj\ Double Junction  
 ***
 
 `(l/r)0014 (Straight to 1/4 slope) 0° > 14.04°`  

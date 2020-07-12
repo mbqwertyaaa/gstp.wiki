@@ -1,6 +1,9 @@
 # Grades in GSTP  
-Only one grade is available.
+Only one grade is available for multiple lengths.  
+
 Grade: 3.125% 1u rise over 32u run. (1/32)  
+gr\x4\64\64  
+Grade: 1.5625% 1u rise over 64u run. (1/64)  
 
 
 ***

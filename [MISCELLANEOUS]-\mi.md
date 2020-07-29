@@ -6,4 +6,6 @@ Triggers (Unsupported)
   
 Track Ends  
   
-Sliders
+Sliders  
+  
+Switchstands  

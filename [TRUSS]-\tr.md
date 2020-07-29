@@ -14,5 +14,5 @@ tr\
 > > 256  
 > > 512  
 > > 1024  
-> > stop (End of track)
-> > transition (From truss to transfer table)
+> > stop (End of track)  
+> > transition (From truss to transfer table)  

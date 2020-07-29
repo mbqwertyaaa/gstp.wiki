@@ -8,7 +8,7 @@ This type of track comes in 64u lengths up to 1024u. It is only available in the
 tr\  
 > transfer_table_512  
 >  
-> st\  
+> 04\  
 > > 64  
 > > 128  
 > > 256  

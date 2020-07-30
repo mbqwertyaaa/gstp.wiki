@@ -13,7 +13,7 @@ dj\ Double Junction
 `(l/r)2444 (2/4 to 4/4 slope) 26.57° > 45°`
 
 ***
-  
+  ![First Switchstand model](https://allenmodels.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/1/9/19-04-06_accu-tie-and-springs-5014.jpg)
 > tu\ [TURNOUTS]  
 > > r512\  
 > > > 04\j\  

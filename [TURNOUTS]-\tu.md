@@ -14,6 +14,7 @@ dj\ Double Junction
 
 ***
   ![First Switchstand model](https://allenmodels.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/1/9/19-04-06_accu-tie-and-springs-5014.jpg)
+[Image Credits - Allen Models](https://allenmodels.com/switch-kits-and-parts/banjo-switch-throw-kit.html)
 > tu\ [TURNOUTS]  
 > > r512\  
 > > > 04\j\  

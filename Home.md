@@ -53,7 +53,7 @@ Maps that are made for trainbuild and are either exclusively or mainly G scale (
 gm_gstp_testtrack
 ## Materials:
 [Propper Textures](https://github.com/MagnumMacKivler/proppertextures)  
-In order to see these textures in Hammer, you need to install the \models\proppertextures in the materials folder. Ignore the \proppertextures folder unless you are making props with [Propper](https://developer.valvesoftware.com/wiki/Propper).
+In order to see these textures in Hammer, you need to install the \models\proppertextures in the materials folder. Ignore the \proppertextures folder unless you are making props with [Propper](https://developer.valvesoftware.com/wiki/Propper).  
 //TODO Add images.
 
 # Reasoning:  

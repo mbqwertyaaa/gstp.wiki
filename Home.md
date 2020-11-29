@@ -15,7 +15,7 @@ and is maintained by the other contributor, [Gold Heart](https://github.com/Gold
 # Basic Information
 Units: 1u = 1'' or 1 inch  
 Gauge: 14u  (Inside of one rail to the other)  
-Flange Gauge: 12u (Outside edge of one flange to another)
+Flange Gauge: 12u (Outside edge of one flange to another)  
 Origin: Located between the rails and sleepers, all geometry goes x+ relative to the original rotation. (4u from bottom, 2u from top)  
 Rails: 1x2u (WxH)  
 Sleepers: 4x4u (WxH)  

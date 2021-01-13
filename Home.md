@@ -2,13 +2,8 @@
 This is a track pack made in Hammer Propper for Garry's Mod made by [qwertyaaa](https://github.com/mbqwertyaaa) using the [Trakpak 3](https://github.com/MagnumMacKivler/trakpak3) design philosophy by [Magnum MacKivler](https://github.com/MagnumMacKivler).  
 GSTP is an acronym for the full title "_G Scale Track Pack_". The "G" originally stood for Gmod, back when Sligwolf released his Mini-trains addon around 2013. The track gauge at that time was 13u. This meant that the rails were off-grid when working in Hammer, 0.5u on either side of 12.  
   
-The name G Scale dates back to 2014 when building custom trains for [Sligwolf's](https://steamcommunity.com/id/SligWolf) [Minitrains](https://steamcommunity.com/workshop/filedetails/?id=149759773) took off and stood for Gmod Scale. There were two different loading gauges (baseplate widths) that were used back then. 12u had its wheels between the tracks and was typically entirely prop built. 18u had a little bit more success, as it rode on top of the tracks with the addition of [Gold Heart's](https://github.com/GoldHeartTheOne) [Mr. Train Loco Part Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=413706525). This added a bunch of wheels in addition to other props like bogies and car bodies. 
+The name G Scale dates back to 2014 when building custom trains for [Sligwolf's](https://steamcommunity.com/id/SligWolf) [Minitrains](https://steamcommunity.com/workshop/filedetails/?id=149759773) took off and stood for Gmod Scale. There were two different loading gauges (baseplate widths) that were used back then. 12u had its wheels between the tracks and was typically entirely prop built. 18u had a little bit more success, as it rode on top of the tracks with the addition of [Gold Heart's](https://github.com/GoldHeartTheOne) [Mr. Train Loco Part Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=413706525). This added a bunch of wheels in addition to other props like bogies and car bodies. He has also released another pack with better wheels. These were originally going to be part of [GoldHeart Narrow Gauge Railway Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=590574800)
 
-
-
-# GSWP  
-GSWP is an acronym for the subpart "_G Scale Wheel Pack_"
-and is maintained by the other contributor, [Gold Heart](https://github.com/GoldHeartTheOne). It contains sizes from 6u to 66u size wheels with bodygroups for different wheel styles including high spoke density and no spokes at all.  
 
 //Insert picture of assorted track  
 

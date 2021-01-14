@@ -5,6 +5,20 @@
 To avoid confusion, this track is not a scale bridge. It is meant to be used in a steaming bay for maintenance and testing.
 This type of track comes in 64u lengths up to 1024u. It is only available in the grid aligned straight. Curves are not planned yet but may come eventually.
 
+On the transfer table, bodygroups respond like this in hammer:  
+0 N0 S0  
+1 N1 S0  
+2 N2 S0  
+3 N0 S1  
+4 N1 S1  
+5 N2 S1  
+6 N0 S2  
+7 N1 S2  
+8 N2 S2  
+
+
+
+
 tr\  
 > transfer_table_512  
 >  

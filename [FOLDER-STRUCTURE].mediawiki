@@ -448,3 +448,6 @@ gstp\models\
                 \---r
                         l_l.mdl
                         l_r.mdl
+To generate:
+ tree /a /f > tree.txt
+ type tree.txt | findstr /v .vtx | findstr /v .phy | findstr /v .vvd > tree2.txt

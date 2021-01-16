@@ -8,7 +8,7 @@ Folder Structure
 [FOLDERS]
 gstp\models\  
  \---gstp
-    +---cu
+    +---cu [CURVES]
     |   +---r1024
     |   |       0090.mdl
     |   |       l0014.mdl
@@ -106,7 +106,7 @@ gstp\models\
     |           r2444.mdl
     |           rs.mdl
     |           
-    +---gr
+    +---gr [GRADES]
     |   +---04
     |   |   |   1024.mdl
     |   |   |   128.mdl
@@ -173,7 +173,7 @@ gstp\models\
     |       \---64
     |               64.mdl
     |               
-    +---mi
+    +---mi [MISCELLANEOUS]
     |   |   04_trigger.mdl
     |   |   44_trigger.mdl
     |   |   l14_trigger.mdl
@@ -226,7 +226,7 @@ gstp\models\
     |           sleeperh.mdl
     |           trackend.mdl
     |           
-    +---st
+    +---st [STRAIGHT]
     |   +---04
     |   |       1.mdl
     |   |       1024.mdl
@@ -301,7 +301,7 @@ gstp\models\
     |           64.mdl
     |           8.mdl
     |           
-    +---tr
+    +---tr [TRUSS]
     |   |   transfer_table_512.mdl
     |   |   
     |   \---04
@@ -313,7 +313,7 @@ gstp\models\
     |           trusstrack.mdl
     |           trusstransfer.mdl
     |           
-    \---tu
+    \---tu [TURNOUT]
         +---r1536
         |   \---04
         |       \---j

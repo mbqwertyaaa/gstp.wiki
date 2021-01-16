@@ -12,5 +12,9 @@ Straights (Vertically flat track with a horizontal slope):
 
 There are a few special/custom pieces that have been made for specific use cases.
 
+These are 04 straights, and move over by 1u, left or right.  
 128_l1  
 128_r1  
+
+This is an 04 straight that sets the track distance for parallel tracks.  
+16x2

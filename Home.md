@@ -46,7 +46,7 @@ There is also a 1/64 slope available in 64u long pieces as a transition from fla
 Maps that are made for trainbuild and are either exclusively or mainly G scale (14u) track should be named according to this scheme:  
 "gm_gstp_*"  
 ### Maps included with GSTP:  
-gm_gstp_testtrack
+gm_gstp_test
 ## Materials:
 [Propper Textures](https://github.com/MagnumMacKivler/proppertextures)  
 In order to see these textures in Hammer, you need to install the \models\proppertextures in the materials folder. Ignore the \proppertextures folder unless you are making props with [Propper](https://developer.valvesoftware.com/wiki/Propper).  

@@ -55,3 +55,5 @@ In order to see these textures in Hammer, you need to install the \models\proppe
 # Reasoning:  
 Sligwolf's Mini Trains was 13 units wide, which was hard to work with in Hammer, as the track was a half unit off grid. Going up to 14 units makes this track much easier to use, and makes a rail segment of 16u long also 16u wide.  
 //TODO flesh this out
+## Thanks to:
+tSG - mapping and bug finding.

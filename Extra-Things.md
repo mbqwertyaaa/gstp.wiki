@@ -1,2 +1,2 @@
 GMPU:  
-`"*.psd", "*.vcproj", "*.svn*", "*.png","*.vmf","*.vmx","*.jpg"`
+`"*.psd", "*.vcproj", "*.svn*", "*.png", "*.vmf", "*.vmx", "*.jpg"`

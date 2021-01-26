@@ -57,6 +57,3 @@ Sligwolf's Mini Trains was 13 units wide, which was hard to work with in Hammer,
 //TODO flesh this out
 ## Thanks to:
 tSG - mapping and bug finding.
-
-### Branches:  
-The repo is branched when updates are made that are not going to be published to the workshop. When a branch is closed, that version is pushed to the workshop.

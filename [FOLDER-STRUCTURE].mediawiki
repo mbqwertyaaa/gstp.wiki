@@ -453,7 +453,6 @@ gstp\models\
                 \---r
                         l_l.mdl
                         l_r.mdl
-                        
 
 To generate:
  tree /a /f > tree.txt

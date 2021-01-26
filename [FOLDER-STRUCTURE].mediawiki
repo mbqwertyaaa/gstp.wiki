@@ -8,7 +8,7 @@ Folder Structure
 [FOLDERS]
 gstp\models\  
  \---gstp
-    +---cu [CURVES]
+    +---cu
     |   +---r1024
     |   |       0090.mdl
     |   |       l0014.mdl
@@ -106,7 +106,7 @@ gstp\models\
     |           r2444.mdl
     |           rs.mdl
     |           
-    +---gr [GRADES]
+    +---gr
     |   +---04
     |   |   |   1024.mdl
     |   |   |   128.mdl
@@ -173,7 +173,7 @@ gstp\models\
     |       \---64
     |               64.mdl
     |               
-    +---mi [MISCELLANEOUS]
+    +---mi
     |   |   04_trigger.mdl
     |   |   44_trigger.mdl
     |   |   l14_trigger.mdl
@@ -189,6 +189,7 @@ gstp\models\
     |   +---04
     |   |       drawbridge.mdl
     |   |       drawbridgebase.mdl
+    |   |       rsg_1024.mdl
     |   |       sleeper.mdl
     |   |       sleeperh.mdl
     |   |       swl.mdl
@@ -226,7 +227,7 @@ gstp\models\
     |           sleeperh.mdl
     |           trackend.mdl
     |           
-    +---st [STRAIGHT]
+    +---st
     |   +---04
     |   |       1.mdl
     |   |       1024.mdl
@@ -242,11 +243,6 @@ gstp\models\
     |   |       512.mdl
     |   |       64.mdl
     |   |       8.mdl
-    |   |       
-    |   +---24
-    |   |       l16.mdl
-    |   |       r16.mdl
-    |   |       r8.mdl
     |   |       
     |   +---44
     |   |       1024.mdl
@@ -301,19 +297,28 @@ gstp\models\
     |           64.mdl
     |           8.mdl
     |           
-    +---tr [TRUSS]
+    +---tr
+    |   |   rail_table_382.mdl
+    |   |   rollingstock_table_512.mdl
     |   |   transfer_table_512.mdl
     |   |   
-    |   \---04
-    |           128.mdl
-    |           256.mdl
-    |           512.mdl
-    |           64.mdl
-    |           trackend.mdl
-    |           trusstrack.mdl
-    |           trusstransfer.mdl
+    |   +---04
+    |   |       128.mdl
+    |   |       256.mdl
+    |   |       512.mdl
+    |   |       64.mdl
+    |   |       64_turntable_entrance.mdl
+    |   |       trackend.mdl
+    |   |       trusstrack.mdl
+    |   |       trusstransfer.mdl
+    |   |       
+    |   +---l14
+    |   |       64_turntable_entrance.mdl
+    |   |       
+    |   \---r14
+    |           64_turntable_entrance.mdl
     |           
-    \---tu [TURNOUT]
+    \---tu
         +---r1536
         |   \---04
         |       \---j
@@ -448,6 +453,8 @@ gstp\models\
                 \---r
                         l_l.mdl
                         l_r.mdl
+                        
+
 To generate:
  tree /a /f > tree.txt
  type tree.txt | findstr /v .vtx | findstr /v .phy | findstr /v .vvd > tree2.txt

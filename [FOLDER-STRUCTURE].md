@@ -3,7 +3,8 @@ Folder Structure
  This page is dedicated to easing that learning curve. 
  Every main folder in [`gstp\models\gstp`](https://github.com/mbqwertyaaa/gstp/tree/master/models/gstp) is only `2` characters long and is
  the first two letters of the word. For example:  
- `st/` = `Straights`.
+ `st/` = `Straights`  
+ `cu/` = `Curves`
 
 [FOLDERS]
 

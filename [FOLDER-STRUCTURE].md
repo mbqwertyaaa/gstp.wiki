@@ -1,12 +1,13 @@
-Folder Structure  
- There is a very efficient folder structure for this pack that may have a steep learning curve.
- This page is dedicated to easing that learning curve. 
- Every main folder in [`gstp\models\gstp`](https://github.com/mbqwertyaaa/gstp/tree/master/models/gstp) is only `2` characters long and is
+### Description
+
+There is a very efficient folder structure for this pack that may have a steep learning curve. This page is dedicated to easing that learning curve. Every main folder in [`gstp\models\gstp`](https://github.com/mbqwertyaaa/gstp/tree/master/models/gstp) is only `2` characters long and is
  the first two letters of the word. For example:  
  `st/` = `Straights`  
  `cu/` = `Curves`
 
-[FOLDERS]
+### Contents
+
+Generated with [recursive tree MD](https://github.com/dvdvideo1234/ZeroBraineProjects/tree/master/ExtractWireWiki/tree.lua) running on [ZBS](https://studio.zerobrane.com/).
 
 `╔`[`gstp`][ref-1-gstp]  
 `╠═══`[`Prefabs`][ref-2-Prefabs]  

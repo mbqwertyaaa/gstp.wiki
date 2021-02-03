@@ -3,7 +3,7 @@
 There is a very efficient folder structure for this pack that may have a steep learning curve. This page is dedicated to easing that learning curve. Every main folder in [`gstp\models\gstp`](https://github.com/mbqwertyaaa/gstp/tree/master/models/gstp) is only `2` characters long and is
  the first two letters of the word. For example:  
  [`st/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BSTRAIGHTS%5D--%5Cst) = `Straights`  
- `cu/` = `Curves`
+ [`cu/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BCURVES%5D--%5Ccu) = `Curves`
 
 ### Contents
 

@@ -813,4 +813,3 @@ Folder Structure
 [ref-400-l%5Fl.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tu/r576/r24/r/l%5Fl.mdl
 [ref-401-l%5Fr.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tu/r576/r24/r/l%5Fr.mdl
 [ref-402-screenshots]: https://github.com/mbqwertyaaa/gstp/blob/master/screenshots
-

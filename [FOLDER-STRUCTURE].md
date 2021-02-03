@@ -7,7 +7,7 @@ There is a very efficient folder structure for this pack that may have a steep l
 
 ### Contents
 
-Generated with [recursive tree MD](https://github.com/dvdvideo1234/ZeroBraineProjects/tree/master/ExtractWireWiki/tree.lua) running on [ZBS](https://studio.zerobrane.com/).
+Generated with [MD tree gen](https://github.com/dvdvideo1234/ZeroBraineProjects/tree/master/ExtractWireWiki/tree.lua) running on [ZBS](https://studio.zerobrane.com/).
 
 `╔`[`gstp`][ref-1-gstp]  
 `╠═══`[`Prefabs`][ref-2-Prefabs]  

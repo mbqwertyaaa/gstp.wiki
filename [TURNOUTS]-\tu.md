@@ -1,9 +1,9 @@
 # Turnouts in [GSTP](https://github.com/mbqwertyaaa/gstp)
 Turn-outs. Get it? They turn out from one track to another.  
 There are three types of turnout currently:  
-`j\` Junction (One side straight, one side diverging.)  
-`dj\` Double Junction  
-`n\` Looks like an N
+`/j` Junction (One side straight, one side diverging.)  
+`/dj` Double Junction  
+`/n` Looks like an N
 ***
 
 `(l/r)0014 (Straight to 1/4 slope) 0° > 14.04°`  

@@ -2,8 +2,13 @@
 
 There is a very efficient folder structure for this pack that may have a steep learning curve. This page is dedicated to easing that learning curve. Every main folder in [`gstp/models/gstp`](https://github.com/mbqwertyaaa/gstp/tree/master/models/gstp) is only `2` characters long and is
  the first two letters of the word. For example:  
- [`st/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BSTRAIGHTS%5D--%5Cst) = `Straights`  
- [`cu/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BCURVES%5D--%5Ccu) = `Curves`
+ [`st/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BSTRAIGHTS%5D--%5Cst) = [`Straights`][ref-206-st]  
+ [`cu/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BCURVES%5D--%5Ccu) = [`Curves`][ref-12-cu]  
+ [`mi/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BMISCELLANEOUS%5D-%5Cmi) = [`Miscellaneous`][ref-159-mi]  
+ [`gr/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BGRADES%5D-%5Cgr) = [`Grades`][ref-104-gr]  
+ [`mi/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BMISCELLANEOUS%5D-%5Cmi) = [`Miscellaneous`][ref-159-mi]  
+ [`tr/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BTRUSS%5D-%5Ctr) = [`Truss`][ref-270-tr]  
+ [`tu/`](https://github.com/mbqwertyaaa/gstp/wiki/%5BTURNOUTS%5D-%5Ctu) = [`Turnouts`][ref-287-tu]  
 
 ### Contents
 

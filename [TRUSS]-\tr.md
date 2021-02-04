@@ -16,17 +16,38 @@ On the transfer table, bodygroups respond like this in hammer:
 7 N1 S2  
 8 N2 S2  
 
+`╔`[`tr`][ref-1-tr]  
+`╠═══`[`04`][ref-2-04]  
+`║   ╠═══`[`128.mdl`][ref-3-128.mdl] [2kB]  
+`║   ╠═══`[`256.mdl`][ref-4-256.mdl] [2kB]  
+`║   ╠═══`[`512.mdl`][ref-5-512.mdl] [2kB]  
+`║   ╠═══`[`64.mdl`][ref-6-64.mdl] [2kB]  
+`║   ╠═══`[`64_turntable_entrance.mdl`][ref-7-64%5Fturntable%5Fentrance.mdl] [2kB]  
+`║   ╠═══`[`trackend.mdl`][ref-8-trackend.mdl] [2kB]  
+`║   ╠═══`[`trusstrack.mdl`][ref-9-trusstrack.mdl] [2kB]  
+`║   ╚═══`[`trusstransfer.mdl`][ref-10-trusstransfer.mdl] [2kB]  
+`╠═══`[`l14`][ref-11-l14]  
+`║   ╚═══`[`64_turntable_entrance.mdl`][ref-12-64%5Fturntable%5Fentrance.mdl] [2kB]  
+`╠═══`[`r14`][ref-13-r14]  
+`║   ╚═══`[`64_turntable_entrance.mdl`][ref-14-64%5Fturntable%5Fentrance.mdl] [2kB]  
+`╠═══`[`rail_table_382.mdl`][ref-15-rail%5Ftable%5F382.mdl] [760B]  
+`╠═══`[`rollingstock_table_512.mdl`][ref-16-rollingstock%5Ftable%5F512.mdl] [960B]  
+`╚═══`[`transfer_table_512.mdl`][ref-17-transfer%5Ftable%5F512.mdl] [3kB]  
 
-
-
-tr\  
-> transfer_table_512  
->  
-> 04\  
-> > 64  
-> > 128  
-> > 256  
-> > 512  
-> > 1024  
-> > stop (End of track)  
-> > transition (From truss to transfer table)  
+[ref-1-tr]: https://github.com/mbqwertyaaa/gstp/models/gstp/tr
+[ref-2-04]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04
+[ref-3-128.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04/128.mdl
+[ref-4-256.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04/256.mdl
+[ref-5-512.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04/512.mdl
+[ref-6-64.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04/64.mdl
+[ref-7-64%5Fturntable%5Fentrance.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04/64%5Fturntable%5Fentrance.mdl
+[ref-8-trackend.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04/trackend.mdl
+[ref-9-trusstrack.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04/trusstrack.mdl
+[ref-10-trusstransfer.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04/trusstransfer.mdl
+[ref-11-l14]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/l14
+[ref-12-64%5Fturntable%5Fentrance.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/l14/64%5Fturntable%5Fentrance.mdl
+[ref-13-r14]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/r14
+[ref-14-64%5Fturntable%5Fentrance.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/r14/64%5Fturntable%5Fentrance.mdl
+[ref-15-rail%5Ftable%5F382.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/rail%5Ftable%5F382.mdl
+[ref-16-rollingstock%5Ftable%5F512.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/rollingstock%5Ftable%5F512.mdl
+[ref-17-transfer%5Ftable%5F512.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/transfer%5Ftable%5F512.mdl

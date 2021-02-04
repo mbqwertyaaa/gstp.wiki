@@ -25,7 +25,7 @@ There are as many as `22` different models of each radius.
 `╠═══`[`r512`][ref-6-r512]  
 `╚═══`[`r576`][ref-7-r576]  
 
-[ref-1-gstp]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/cu
+[ref-1-cu]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/cu
 [ref-2-r1024]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/cu/r1024
 [ref-3-r1088]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/cu/r1088
 [ref-4-r1536]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/cu/r1536

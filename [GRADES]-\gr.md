@@ -1,10 +1,9 @@
 # Grades in GSTP  
 Only one grade is available for multiple lengths.  
 
-Grade: 3.125% 1u rise over 32u run. (1/32)  
+Grade: `3.125%` `1u` rise over `32u` run. (1/32)  
 gr\x4\64\64  
-Grade: 1.5625% 1u rise over 64u run. (1/64)  
-
+Grade: `1.5625%` `1u` rise over `64u` run. (1/64)  
 
 ***
 
@@ -14,5 +13,5 @@ Grade: 1.5625% 1u rise over 64u run. (1/64)
 `4/4 (4u to the side for every 4u forward) 45°`  
 
 There are a few special/custom pieces that have been made for specific use cases.  
-These are 1/64 grades, in each type of straight.  
-64\64
+These are `1/64` grades, in each type of straight.  
+`64\64`

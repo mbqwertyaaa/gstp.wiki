@@ -34,7 +34,7 @@ On the transfer table, bodygroups respond like this in hammer:
 `╠═══`[`rollingstock_table_512.mdl`][ref-16-rollingstock%5Ftable%5F512.mdl] [960B]  
 `╚═══`[`transfer_table_512.mdl`][ref-17-transfer%5Ftable%5F512.mdl] [3kB]  
 
-[ref-1-tr]: https://github.com/mbqwertyaaa/gstp/models/gstp/tr
+[ref-1-tr]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr
 [ref-2-04]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04
 [ref-3-128.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04/128.mdl
 [ref-4-256.mdl]: https://github.com/mbqwertyaaa/gstp/blob/master/models/gstp/tr/04/256.mdl

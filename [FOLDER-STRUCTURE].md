@@ -6,7 +6,6 @@ There is a very efficient folder structure for this pack that may have a steep l
  [`cu/`][ref-12-cu]  = [`Curves`](https://github.com/mbqwertyaaa/gstp/wiki/%5BCURVES%5D--%5Ccu)  
  [`mi/`][ref-159-mi] = [`Miscellaneous`](https://github.com/mbqwertyaaa/gstp/wiki/%5BMISCELLANEOUS%5D-%5Cmi)  
  [`gr/`][ref-104-gr] = [`Grades`](https://github.com/mbqwertyaaa/gstp/wiki/%5BGRADES%5D-%5Cgr)  
- [`mi/`][ref-159-mi] = [`Miscellaneous`](https://github.com/mbqwertyaaa/gstp/wiki/%5BMISCELLANEOUS%5D-%5Cmi)  
  [`tr/`][ref-270-tr] = [`Truss`](https://github.com/mbqwertyaaa/gstp/wiki/%5BTRUSS%5D-%5Ctr)  
  [`tu/`][ref-287-tu] = [`Turnouts`](https://github.com/mbqwertyaaa/gstp/wiki/%5BTURNOUTS%5D-%5Ctu)  
 
